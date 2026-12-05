@@ -1,0 +1,243 @@
+/* ============================================
+   Блок: product-list (СЕТКА)
+   ============================================ */
+.product-list {
+    display: flex;
+    flex-direction: column;
+    /* По умолчанию - список (вертикально) */
+    gap: 20px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.product-list__item {
+    margin: 0;
+    padding: 0;
+}
+
+/* ============================================
+   Блок: product-card (КАРТОЧКА - БАЗОВЫЙ ВИД: СПИСОК)
+   ============================================ */
+.product-card {
+    display: flex;
+    flex-direction: row;
+    /* Горизонтальное расположение */
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    background-color: #2a2b2e;
+    border: 2px solid #26aa9a;
+    border-radius: 16px;
+    height: 260px;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+.product-card__image {
+    flex-shrink: 0;
+    width: 300px;
+    height: 240px;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+.product-card__description {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-width: 0;
+    padding: 24px 32px;
+    background: linear-gradient(90deg, rgba(38, 170, 154, 0.2) 0%, rgba(38, 170, 154, 0.6) 100%);
+    border-radius: 12px;
+    height: 240px;
+    box-sizing: border-box;
+}
+
+.product-card__title {
+    margin: 0 0 15px 0;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 26px;
+    color: #ffffff;
+}
+
+.product-card__title span {
+    display: block;
+}
+
+.product-card__text {
+    margin: 0;
+    max-width: 460px;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.product-card__info {
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    width: 220px;
+}
+
+.product-card__price {
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 28px;
+    color: #26aa9a;
+}
+
+.product-card__actions {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+}
+
+.product-card__button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 200px;
+    height: 48px;
+    border-radius: 8px;
+    font-family: "Golos Text", "Arial", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+    text-align: center;
+    cursor: pointer;
+    transition: opacity 0.2s ease;
+}
+
+.product-card__button:hover {
+    opacity: 0.85;
+}
+
+.product-card__button--primary {
+    background-color: #26aa9a;
+    color: #1f2023;
+    border: 2px solid #26aa9a;
+}
+
+.product-card__button--secondary {
+    background-color: transparent;
+    color: #ffffff;
+    border: 2px solid #26aa9a;
+}
+
+.product-card__delivery {
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+    color: rgba(255, 255, 255, 0.5);
+}
+
+/* ============================================
+   Модификатор: product-list--grid (ВИД: СЕТКА)
+   ============================================ */
+.product-list--grid {
+    flex-direction: row;
+    /* Карточки в ряд */
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 20px;
+}
+
+.product-list--grid .product-list__item {
+    width: 380px;
+    /* Фиксированная ширина карточки в сетке */
+    flex-shrink: 0;
+}
+
+/* Перестраиваем карточку в вертикальную */
+.product-list--grid .product-card {
+    flex-direction: column;
+    align-items: stretch;
+    height: 640px;
+    padding: 20px;
+    gap: 0;
+}
+
+.product-list--grid .product-card__image {
+    width: 340px;
+    height: 240px;
+    margin: 0 auto 30px auto;
+    /* Центрирование и отступ снизу */
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+.product-list--grid .product-card__description {
+    height: auto;
+    min-height: auto;
+    padding: 0;
+    background: none;
+    /* Убираем градиент в режиме сетки, если он не нужен по макету */
+    border-radius: 0;
+    margin-bottom: 0;
+}
+
+.product-list--grid .product-card__title {
+    font-size: 16px;
+    line-height: 22px;
+    color: #ffffff;
+    margin: 0 0 15px 0;
+}
+
+.product-list--grid .product-card__text {
+    max-width: 340px;
+    font-size: 14px;
+    line-height: 20px;
+    color: rgba(255, 255, 255, 0.5);
+    margin: 0 0 35px 0;
+}
+
+.product-list--grid .product-card__info {
+    width: 100%;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+    margin-top: auto;
+    /* Прижимаем блок с ценой и кнопками к низу карточки */
+}
+
+.product-list--grid .product-card__price {
+    font-size: 24px;
+    line-height: 28px;
+    color: #26aa9a;
+    margin-bottom: 20px;
+    text-align: left;
+    width: 100%;
+}
+
+.product-list--grid .product-card__actions {
+    flex-direction: row;
+    /* Кнопки в ряд */
+    gap: 10px;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.product-list--grid .product-card__button {
+    width: 165px;
+    /* Ширина кнопок в сетке */
+    height: 48px;
+    border-radius: 8px;
+    font-size: 14px;
+    line-height: 20px;
+    flex-shrink: 0;
+}
+
+.product-list--grid .product-card__delivery {
+    font-size: 14px;
+    line-height: 20px;
+    color: rgba(255, 255, 255, 0.5);
+    text-align: left;
+    width: 100%;
+}

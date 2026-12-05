@@ -3,4 +3,5 @@
 @import "global/container.css";
 @import "blocks/header.css";
 @import "blocks/page-content.css";
+@import "blocks/product-list.css";
 @import "blocks/footer.css";
