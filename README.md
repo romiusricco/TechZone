@@ -4,7 +4,7 @@
 
 ## Скриншот
 
-![Скриншот TechZone](./docs/screenshot.png)
+
 
 ## Быстрый старт
 
