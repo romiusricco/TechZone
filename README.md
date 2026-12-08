@@ -4,8 +4,6 @@
 
 ## Скриншот
 
-
-
 ## Быстрый старт
 
 1. Откройте проект в VS Code.
@@ -41,10 +39,6 @@ images/           # изображения каталога, логотип и �
 js/               # скрипт переключения вида
 docs/             # документация и скриншот
 ```
-
-## О доработке
-
-Исходник сохранён в ветке `original-source`; доработанная версия находится в ветке `main`. Подробности внесённых изменений описаны в [CHANGES.md](./CHANGES.md). Живой перечень отличий доступен в [сравнении веток](https://github.com/romiusricco/TechZone/compare/original-source...main); исходник также доступен в [дереве ветки original-source](https://github.com/romiusricco/TechZone/tree/original-source).
 
 ## Лицензия
 
