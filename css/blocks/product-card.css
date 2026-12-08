@@ -1,7 +1,6 @@
 /* ============================================
-   Блок: product-card (КАРТОЧКА)
+   Блок: product-card (КАРТОЧКА - БАЗОВЫЙ ВИД: СПИСОК)
    ============================================ */
-
 .product-card {
     display: flex;
     flex-direction: row;
@@ -118,11 +117,10 @@
 }
 
 /* ============================================
-   Модификатор: product-list--grid (стили карточки в сетке)
-   TODO: переименовать в product-card--vertical на шаге 1
+   Модификатор: product-card--vertical (ВИД: СЕТКА)
+   Переопределяем ТОЛЬКО меняющиеся свойства
    ============================================ */
-
-.product-list--grid .product-card {
+.product-card--vertical {
     flex-direction: column;
     align-items: stretch;
     height: 640px;
@@ -130,75 +128,51 @@
     gap: 0;
 }
 
-.product-list--grid .product-card__image {
+.product-card--vertical .product-card__image {
     width: 340px;
-    height: 240px;
     margin: 0 auto 30px auto;
-    border-radius: 12px;
-    object-fit: cover;
 }
 
-.product-list--grid .product-card__description {
+.product-card--vertical .product-card__description {
     height: auto;
-    min-height: auto;
     padding: 0;
     background: none;
     border-radius: 0;
-    margin-bottom: 0;
 }
 
-.product-list--grid .product-card__title {
+.product-card--vertical .product-card__title {
     font-size: 16px;
     line-height: 22px;
-    color: #ffffff;
-    margin: 0 0 15px 0;
 }
 
-.product-list--grid .product-card__text {
+.product-card--vertical .product-card__text {
     max-width: 340px;
-    font-size: 14px;
-    line-height: 20px;
-    color: rgba(255, 255, 255, 0.5);
     margin: 0 0 35px 0;
 }
 
-.product-list--grid .product-card__info {
+.product-card--vertical .product-card__info {
     width: 100%;
-    flex-direction: column;
     align-items: flex-start;
-    gap: 0;
     margin-top: auto;
 }
 
-.product-list--grid .product-card__price {
-    font-size: 24px;
-    line-height: 28px;
-    color: #26aa9a;
-    margin-bottom: 20px;
+.product-card--vertical .product-card__price {
     text-align: left;
     width: 100%;
 }
 
-.product-list--grid .product-card__actions {
+.product-card--vertical .product-card__actions {
     flex-direction: row;
     gap: 10px;
-    width: 100%;
     margin-bottom: 20px;
 }
 
-.product-list--grid .product-card__button {
+.product-card--vertical .product-card__button {
     width: 165px;
-    height: 48px;
-    border-radius: 8px;
-    font-size: 14px;
-    line-height: 20px;
     flex-shrink: 0;
 }
 
-.product-list--grid .product-card__delivery {
-    font-size: 14px;
-    line-height: 20px;
-    color: rgba(255, 255, 255, 0.5);
+.product-card--vertical .product-card__delivery {
     text-align: left;
     width: 100%;
 }

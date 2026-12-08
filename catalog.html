@@ -10,6 +10,7 @@
 </head>
 
 <body>
+  <!-- Шапка сайта: логотип + кнопка меню -->
   <header class="header">
     <div class="container">
       <div class="header__content">
@@ -22,13 +23,14 @@
       </div>
     </div>
   </header>
+
   <main>
     <div class="page-content">
       <div class="container">
+        <!-- Заголовок страницы + переключатель вида (список/сетка) -->
         <div class="page-content__head">
           <h1 class="page-content__title">Товары</h1>
           <div class="page-content__switch">
-            <!-- Добавлены data-атрибуты для JS -->
             <button class="page-content__toggle page-content__toggle--current" data-view="list" type="button">
               <img src="images/icon-list.svg" height="24" width="24" alt="Вид списка">
             </button>
@@ -38,21 +40,25 @@
           </div>
         </div>
 
-        <!-- ОДИН список. JS переключает вид через модификатор -->
+        <!-- 
+          Каталог товаров (БЭМ-блок product-list)
+          JS переключает модификатор product-list--grid для смены раскладки
+          и product-card--vertical для карточек
+        -->
         <ul class="product-list">
           <li class="product-list__item">
+            <!-- Карточка товара 1: Ноутбук MSI Katana -->
             <article class="product-card">
               <img class="product-card__image" src="images/MSI_Katana_GF76_11UC-887XRU.png"
                 alt="Ноутбук игровой MSI Katana GF76 11UC-887XRU">
               <div class="product-card__description">
                 <h2 class="product-card__title">
-                  Ноутбук игровой<br>
-                  MSI Katana GF76 11UC-887XRU
+                  <span>Ноутбук игровой</span>
+                  <span>MSI Katana GF76 11UC-887XRU</span>
                 </h2>
                 <p class="product-card__text">Игровой ноутбук MSI Katana GF76 11UC-887XRU оборудован шестиядерным
                   процессором Intel Core i5 11260H с&nbsp;тактовой частотой, достигающей 4,4&nbsp;ГГц,
-                  и&nbsp;оперативной
-                  памятью на&nbsp;8&nbsp;Гб.</p>
+                  и&nbsp;оперативной памятью на&nbsp;8&nbsp;Гб.</p>
               </div>
               <div class="product-card__info">
                 <span class="product-card__price">78 960 руб.</span>
@@ -65,15 +71,15 @@
             </article>
           </li>
 
-          <!-- Карточка 2 -->
+          <!-- Карточка товара 2: Монитор Samsung Odyssey -->
           <li class="product-list__item">
             <article class="product-card">
               <img class="product-card__image" src="images/Samsung_Odyssey_Ark_55VA_S55BG970NI.png"
                 alt="Монитор игровой Samsung Odyssey Ark 55VA S55BG970NI">
               <div class="product-card__description">
                 <h2 class="product-card__title">
-                  Монитор игровой<br>
-                  Samsung Odyssey Ark 55" VA S55BG970NI
+                  <span>Монитор игровой</span>
+                  <span>Samsung Odyssey Ark 55" VA S55BG970NI</span>
                 </h2>
                 <p class="product-card__text">Матовая поверхность дает возможность работать за&nbsp;компьютером
                   в&nbsp;любое время суток. Видеопроцессор GeForce RTX 3050 объемом 4&nbsp;Гб исключает вероятность
@@ -90,15 +96,15 @@
             </article>
           </li>
 
-          <!-- Карточка 3 -->
+          <!-- Карточка товара 3: Системный блок Thunderobot -->
           <li class="product-list__item">
             <article class="product-card">
-              <img class="product-card__image" src="images/Thunderobot_BW_II_ProXLDi5-1240032G.png"
+              <img class="product-card__image" src="images/Thunderobot_BW_III_Pro_XL_D_i5-12400_32G.png"
                 alt="Системный блок игровой Thunderobot BW III Pro XL D (i5-12400/32G)">
               <div class="product-card__description">
                 <h2 class="product-card__title">
-                  Системный блок игровой<br>
-                  Thunderobot BW III Pro XL D (i5-12400/32G)
+                  <span>Системный блок игровой</span>
+                  <span>Thunderobot BW III Pro XL D (i5-12400/32G)</span>
                 </h2>
                 <p class="product-card__text">Игровой системный блок Thunderobot BW&nbsp;III Pro
                   XL&nbsp;D(i5-12400/32G/SSD512G/RTX3060/noOS) работает на&nbsp;базе шестиядерного процессора Intel
@@ -118,6 +124,8 @@
       </div>
     </div>
   </main>
+
+  <!-- Подвал сайта: логотип + контакты -->
   <footer class="footer">
     <div class="container">
       <div class="footer__content">
@@ -137,7 +145,8 @@
       </div>
     </div>
   </footer>
-  <!-- Скрипт переключения -->
+
+  <!-- Скрипт переключения вида каталога (список ↔ сетка) -->
   <script src="js/switch-view.js"></script>
 </body>
 
