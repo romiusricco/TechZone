@@ -10,18 +10,16 @@ TechZone — каталог товаров. После первичной дор
 
 ## Сводка по коммитам ветки `bug_fixes`
 
-| Сообщение                                                                                | Что сделано                                                                                                                              |
-| ---------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| `refactor: разделить product-list.css на product-list и product-card`                    | Вынесены стили карточки в отдельный файл `product-card.css` (п.7)                                                                        |
-| `refactor: вынести модификатор product-card--vertical из product-list--grid`             | Карточка получила собственный модификатор, не зависящий от списка (п.1)                                                                  |
-| `style: сверить карточку с макетом (цвета, тени, размеры)`                               | `#28292d`, `border-radius: 12px`, `box-shadow`, колонка 200px (п.11)                                                                     |
-| `fix: карточка тянется контентом (min-height, stretch, justify-content)`                 | `height: 100%`, `min-height`, `overflow` убран, `justify-content: center` (п.8, п.13)                                                    |
-| `fix: ширина li через calc() и width: 100% для базового вида`                            | Формула `calc(100% / 3 - (30px * 2 / 3))` вместо фиксированных 380px (п.9, п.10)                                                         |
-| `style: кнопки через padding, убрать дубли и лишнее, добавить flex-wrap`                 | `padding: 12px 0` вместо `height: 48px`, убраны `font-family`/`cursor`/`transition`, добавлен `flex-wrap: wrap` (п.12, п.14, п.15, п.16) |
-| `fix: заменить br на два span в заголовке карточки`                                      | `<br>` заменён на два `<span class="product-card__title-line">` (п.3)                                                                    |
-| `fix: вернуть width и height у изображений для предотвращения CLS`                       | Атрибуты `width="340" height="240"` возвращены в HTML (п.2)                                                                              |
-| `fix: JS добавляет модификатор product-card--vertical к карточкам`                       | `switch-view.js` теперь переключает и список, и карточки                                                                                 |
-| `style: убрать дубли font-weight/border/box-sizing, оптимизировать кнопки и комментарии` | Финальная чистка: −11 строк, поведение идентично (п.14, п.15)                                                                            |
+| `refactor: разделить product-list.css на product-list и product-card` | Вынесены стили карточки в отдельный файл `product-card.css` (п.7) |
+| `refactor: вынести модификатор product-card--vertical из product-list--grid` | Карточка получила собственный модификатор, не зависящий от списка (п.1) |
+| `style: сверить карточку с макетом (цвета, тени, размеры)` | `#28292d`, `border-radius: 12px`, `box-shadow`, колонка 200px (п.11) |
+| `fix: карточка тянется контентом (min-height, stretch, justify-content)` | `height: 100%`, `min-height`, `overflow` убран, `justify-content: center` (п.8, п.13) |
+| `fix: ширина li через calc() и width: 100% для базового вида` | Формула `calc(100% / 3 - (30px * 2 / 3))` вместо фиксированных 380px (п.9, п.10) |
+| `style: кнопки через padding, убрать дубли и лишнее, добавить flex-wrap` | `padding: 12px 0` вместо `height: 48px`, убраны `font-family`/`cursor`/`transition`, добавлен `flex-wrap: wrap` (п.12, п.14, п.15, п.16) |
+| `fix: заменить br на два span в заголовке карточки` | `<br>` заменён на два `<span class="product-card__title-line">` (п.3) |
+| `fix: вернуть width и height у изображений для предотвращения CLS` | Атрибуты `width="340" height="240"` возвращены в HTML (п.2) |
+| `fix: JS добавляет модификатор product-card--vertical к карточкам` | `switch-view.js` теперь переключает и список, и карточки |
+| `style: убрать дубли font-weight/border/box-sizing, оптимизировать кнопки и комментарии` | Финальная чистка: −11 строк, поведение идентично (п.14, п.15) |
 
 ## Что доработано
 
