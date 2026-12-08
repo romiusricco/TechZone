@@ -79,16 +79,13 @@
     align-items: center;
     justify-content: center;
     width: 200px;
-    padding: 12px 0;
+    padding: 12px 20px;
+    background-color: #26aa9a;
+    color: #1f2023;
     border: 2px solid #26aa9a;
     border-radius: 8px;
     font-size: 14px;
     line-height: 20px;
-}
-
-.product-card__button--primary {
-    background-color: #26aa9a;
-    color: #1f2023;
 }
 
 .product-card__button--secondary {
