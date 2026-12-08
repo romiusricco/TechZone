@@ -5,13 +5,14 @@ document.addEventListener("DOMContentLoaded", () => {
 
   toggles.forEach((toggle) => {
     toggle.addEventListener("click", () => {
-      // 1. Активная кнопка
+      // 1. Убираем активный класс у всех кнопок
       toggles.forEach((btn) =>
         btn.classList.remove("page-content__toggle--current"),
       );
+      // 2. Добавляем активный класс нажатой кнопке
       toggle.classList.add("page-content__toggle--current");
 
-      // 2. Переключаем вид списка И карточек
+      // 3. Переключаем вид списка И карточек
       const isGrid = toggle.dataset.view === "grid";
       productList.classList.toggle("product-list--grid", isGrid);
       cards.forEach((card) =>
