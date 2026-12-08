@@ -4,20 +4,19 @@
 .product-card {
     display: flex;
     flex-direction: row;
-    align-items: center;
+    align-items: stretch;
     gap: 50px;
     padding: 10px 50px 10px 10px;
     background-color: #28292d;
     border-radius: 12px;
-    height: 260px;
+    height: 100%;
+    min-height: 260px;
     box-sizing: border-box;
-    overflow: hidden;
 }
 
 .product-card__image {
     flex-shrink: 0;
     width: 300px;
-    height: 240px;
     border-radius: 12px;
     object-fit: cover;
 }
@@ -66,6 +65,7 @@
     line-height: 28px;
     color: #26aa9a;
     margin-bottom: 20px;
+    justify-content: center;
 }
 
 .product-card__actions {
@@ -123,10 +123,9 @@
 .product-card--vertical {
     flex-direction: column;
     align-items: stretch;
-    height: 640px;
+    min-height: 640px;
     padding: 20px;
     gap: 0;
-    overflow: visible;
 }
 
 .product-card--vertical .product-card__image {
@@ -135,7 +134,6 @@
 }
 
 .product-card--vertical .product-card__description {
-    height: auto;
     padding: 0;
     background: none;
     border-radius: 0;
