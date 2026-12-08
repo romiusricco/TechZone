@@ -29,7 +29,4 @@ TechZone — проект, принятый на доработку.
 
 [Сравнить `original-source` и `main`](https://github.com/romiusricco/TechZone/compare/original-source...main).
 
-## TODO / требует уточнения
 
-- Уточнить содержание коммитов `alternative net tuning` и `tune misc`.
-- Уточнить конкретные изменения шрифтов и БЭМ-классов.
