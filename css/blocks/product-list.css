@@ -21,11 +21,9 @@
 .product-list--grid {
     flex-direction: row;
     flex-wrap: wrap;
-    justify-content: flex-start;
     gap: 30px;
 }
 
 .product-list--grid .product-list__item {
     width: calc(100% / 3 - (30px * 2 / 3));
-    flex-shrink: 0;
 }
