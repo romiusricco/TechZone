@@ -169,6 +169,7 @@
 }
 
 .product-card--vertical .product-card__button {
+    flex: 1;
     width: 165px;
 }
 
