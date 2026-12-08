@@ -6,9 +6,9 @@
     flex-direction: row;
     align-items: center;
     gap: 50px;
-    padding: 10px 30px 10px 10px;
-    background-color: #2a2b2e;
-    border-radius: 16px;
+    padding: 10px 50px 10px 10px;
+    background-color: #28292d;
+    border-radius: 12px;
     height: 260px;
     box-sizing: border-box;
     overflow: hidden;
@@ -57,7 +57,7 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-    width: 220px;
+    width: 200px;
 }
 
 .product-card__price {
@@ -126,6 +126,7 @@
     height: 640px;
     padding: 20px;
     gap: 0;
+    overflow: visible;
 }
 
 .product-card--vertical .product-card__image {
@@ -169,7 +170,7 @@
 
 .product-card--vertical .product-card__button {
     width: 165px;
-    flex-shrink: 0;
+
 }
 
 .product-card--vertical .product-card__delivery {
